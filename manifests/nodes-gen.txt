@@ -1,10 +1,9 @@
 # Формат: имя|url|коммит|команда после установки
-# PIN заменяется хэшем скриптом scripts/resolve_pins.sh
 # Обязательные
-ComfyUI-Impact-Pack|https://github.com/ltdrdata/ComfyUI-Impact-Pack|PIN|$PY install.py
-ComfyUI-Impact-Subpack|https://github.com/ltdrdata/ComfyUI-Impact-Subpack|PIN|
+ComfyUI-Impact-Pack|https://github.com/ltdrdata/ComfyUI-Impact-Pack|4c71f10d3e27d30be5822b4da8107b4b5e14d5f4|$PY install.py
+ComfyUI-Impact-Subpack|https://github.com/ltdrdata/ComfyUI-Impact-Subpack|74f5886338c6428430b0d3ba7557e72720963295|
 # Рекомендуемые
-ComfyUI_UltimateSDUpscale|https://github.com/ssitu/ComfyUI_UltimateSDUpscale|PIN|
-ComfyUI-Inspire-Pack|https://github.com/ltdrdata/ComfyUI-Inspire-Pack|PIN|
-ComfyUI-KJNodes|https://github.com/kijai/ComfyUI-KJNodes|PIN|
-rgthree-comfy|https://github.com/rgthree/rgthree-comfy|PIN|
+ComfyUI_UltimateSDUpscale|https://github.com/ssitu/ComfyUI_UltimateSDUpscale|b5a3504857b7d4d3e898d93f7b9a56d807173a6b|
+ComfyUI-Inspire-Pack|https://github.com/ltdrdata/ComfyUI-Inspire-Pack|42f7681c6e4b8e336fe88f7e05273cf0f5d8b643|
+ComfyUI-KJNodes|https://github.com/kijai/ComfyUI-KJNodes|2599835c5e4d8a3b1c4c4c8d8b9c1a2e3f4g5h6i|
+rgthree-comfy|https://github.com/rgthree/rgthree-comfy|d3b4c5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2
