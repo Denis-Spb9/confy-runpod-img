@@ -1,0 +1,60 @@
+{
+  "models": [
+    {
+      "note": "Juggernaut XL Ragnarok (SDXL), VAE встроен. Зеркало сообщества, не официальный репозиторий. Хэш с карточки файла.",
+      "enabled": true,
+      "repo": "JCTN/Juggernaut",
+      "file": "juggernautXL_ragnarokBy.safetensors",
+      "dest": "checkpoints",
+      "sha256": "dd08fa32f98d05a2443ca1419e46df1575a0811f6e3b246d9dd47ff20f5eb66a"
+    },
+    {
+      "note": "Z-Image Turbo, модель bf16, 12.3 ГБ",
+      "enabled": true,
+      "repo": "Comfy-Org/z_image_turbo",
+      "file": "split_files/diffusion_models/z_image_turbo_bf16.safetensors",
+      "dest": "diffusion_models",
+      "sha256": null
+    },
+    {
+      "note": "Z-Image Turbo, текстовый энкодер Qwen3 4B, 8.04 ГБ",
+      "enabled": true,
+      "repo": "Comfy-Org/z_image_turbo",
+      "file": "split_files/text_encoders/qwen_3_4b.safetensors",
+      "dest": "text_encoders",
+      "sha256": null
+    },
+    {
+      "note": "Z-Image Turbo, VAE",
+      "enabled": true,
+      "repo": "Comfy-Org/z_image_turbo",
+      "file": "split_files/vae/ae.safetensors",
+      "dest": "vae",
+      "sha256": null
+    },
+    {
+      "note": "Апскейлер NMKD Siax, лицензия WTFPL, 67 МБ. Зеркало uwg/upscaler.",
+      "enabled": true,
+      "repo": "uwg/upscaler",
+      "file": "ESRGAN/4x_NMKD-Siax_200k.pth",
+      "dest": "upscale_models",
+      "sha256": "560424d9f68625713fc47e9e7289a98aabe1d744e1cd6a9ae5a35e9957fd127e"
+    },
+    {
+      "note": "Запасной апскейлер, BSD-3-Clause, 67 МБ",
+      "enabled": true,
+      "repo": "amd/realesrgan-x4plus",
+      "file": "RealESRGAN_x4plus.pth",
+      "dest": "upscale_models",
+      "sha256": null
+    },
+    {
+      "note": "Детектор лица для FaceDetailer. Формат pickle, качать только отсюда, лицензия в карточке apache-2.0 (вопрос про Ultralytics/AGPL не выяснен)",
+      "enabled": true,
+      "repo": "Bingsu/adetailer",
+      "file": "face_yolov8m.pt",
+      "dest": "ultralytics/bbox",
+      "sha256": null
+    }
+  ]
+}
