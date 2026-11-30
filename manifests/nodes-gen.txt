@@ -1,9 +1,9 @@
 # Формат: имя|url|коммит|команда после установки
 # Обязательные
-ComfyUI-Impact-Pack|https://github.com/ltdrdata/ComfyUI-Impact-Pack|4c71f10d3e27d30be5822b4da8107b4b5e14d5f4|$PY install.py
-ComfyUI-Impact-Subpack|https://github.com/ltdrdata/ComfyUI-Impact-Subpack|74f5886338c6428430b0d3ba7557e72720963295|
+ComfyUI-Impact-Pack|https://github.com/ltdrdata/ComfyUI-Impact-Pack|9d5701403a2f4c1358b278432d331657443d1f1f|$PY install.py
+ComfyUI-Impact-Subpack|https://github.com/ltdrdata/ComfyUI-Impact-Subpack|7f45b7563e48eebbd9b53db2dc122c479521150a|
 # Рекомендуемые
-ComfyUI_UltimateSDUpscale|https://github.com/ssitu/ComfyUI_UltimateSDUpscale|b5a3504857b7d4d3e898d93f7b9a56d807173a6b|
-ComfyUI-Inspire-Pack|https://github.com/ltdrdata/ComfyUI-Inspire-Pack|42f7681c6e4b8e336fe88f7e05273cf0f5d8b643|
-ComfyUI-KJNodes|https://github.com/kijai/ComfyUI-KJNodes|2599835c5e4d8a3b1c4c4c8d8b9c1a2e3f4g5h6i|
-rgthree-comfy|https://github.com/rgthree/rgthree-comfy|d3b4c5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2
+ComfyUI_UltimateSDUpscale|https://github.com/ssitu/ComfyUI_UltimateSDUpscale|8b39188c2eae8afd354a2a08c120522593c4ec13|
+ComfyUI-Inspire-Pack|https://github.com/ltdrdata/ComfyUI-Inspire-Pack|f7a82f6543b9d207f8db265d6ad202f7a7a840c2|
+ComfyUI-KJNodes|https://github.com/kijai/ComfyUI-KJNodes|9e97a4abf70e524a17008491d1472c8a7c9e9195|
+rgthree-comfy|https://github.com/rgthree/rgthree-comfy|60c29891b8c1dcb1a77b25e7ab77c1e42998b836|
