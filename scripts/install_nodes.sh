@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Ставит кастомные ноды строго на закреплённых коммитах из манифеста.
 set -euo pipefail
+export GIT_TERMINAL_PROMPT=0
 MANIFEST=$1
 NODES=${NODES_DIR:-/opt/ComfyUI/custom_nodes}
 CONSTRAINTS=${CONSTRAINTS_FILE:-/opt/constraints.txt}
@@ -18,6 +19,7 @@ while IFS= read -r line || [ -n "$line" ]; do
     echo "ОШИБКА: нода $name не закреплена ($commit). Запусти scripts/resolve_pins.sh" >&2
     exit 1
   fi
+  echo "=== $name @ $commit"
   d="$NODES/$name"
   mkdir -p "$d"
   (
@@ -26,7 +28,11 @@ while IFS= read -r line || [ -n "$line" ]; do
     git remote add origin "$url"
     git fetch -q --depth 1 origin "$commit"
     git checkout -q FETCH_HEAD
-    git submodule update --init --recursive
+    if [ -f .gitmodules ]; then
+      echo "У ноды $name есть подмодули, пробую скачать (необязательно)"
+      git submodule update --init --recursive --depth 1 \
+        || echo "WARNING: подмодули $name не скачались, продолжаю без них"
+    fi
     if [ -f requirements.txt ]; then
       "$PY" -m pip install -r requirements.txt -c "$CONSTRAINTS"
     fi
@@ -37,3 +43,4 @@ done < "$MANIFEST"
 
 # Не роняет сборку, но покажет конфликты зависимостей в логе
 "$PY" -m pip check || echo "WARNING: pip check нашёл конфликты, проверь лог выше"
+
