@@ -56,5 +56,5 @@ COPY scripts/ /opt/scripts/
 RUN chmod +x /opt/scripts/*.sh
 
 EXPOSE 8188 8888 22
-ENTRYPOINT ["/usr/bin/tini", "--"]
+ENTRYPOINT ["/usr/bin/tini", "-s", "--"]
 CMD ["/opt/scripts/start.sh"]
