@@ -53,8 +53,16 @@ RUN cd /opt/ComfyUI && /opt/venv-comfy/bin/python main.py --cpu --quick-test-for
 
 COPY manifests/models.json /opt/manifests/models.json
 COPY scripts/ /opt/scripts/
-RUN chmod +x /opt/scripts/*.sh
+
+RUN set -eux; \
+    find /opt/scripts -type f -name '*.sh' -exec sed -i 's/\r$//' {} +; \
+    find /opt/scripts -type f -name '*.sh' -exec sed -i '1s/^\xEF\xBB\xBF//' {} +; \
+    chmod 755 /opt/scripts/*.sh; \
+    ls -la /opt/scripts; \
+    head -1 /opt/scripts/start.sh | cat -A; \
+    test -f /opt/scripts/start.sh || { echo "FATAL: нет /opt/scripts/start.sh"; exit 1; }
+
+RUN date -u +%FT%TZ > /opt/BUILD_STAMP
 
 EXPOSE 8188 8888 22
-ENTRYPOINT ["/usr/bin/tini", "-s", "--"]
-CMD ["/opt/scripts/start.sh"]
+CMD ["/bin/bash", "/opt/scripts/start.sh"]
